@@ -21,4 +21,13 @@ Communication between business logic and template.
 * Two-way data binding ([(ngModel)]="data")
 
 ### String Interpolation
+{{ }}
 
+### Property Binding
+[property]="expression"
+
+### Property Binding vs String Interpolation
+- to print use string interpolation
+- to show content based on some attributes use property binding
+
+### Event Binding
