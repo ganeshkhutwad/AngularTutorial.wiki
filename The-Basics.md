@@ -6,3 +6,19 @@
 * styles - define array of strings with styles
 * styleUrls - array of style files.
 
+### What is data binding?
+* Data binding = communication
+Communication between business logic and template.
+
+### Output Data - Business logic to template
+* string interpolation ({{ data }})
+* property binding ([property]="data")
+
+### React to user events
+* event binding ((event)="expression")
+
+### Combination of both
+* Two-way data binding ([(ngModel)]="data")
+
+### String Interpolation
+
