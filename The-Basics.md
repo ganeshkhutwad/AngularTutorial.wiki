@@ -36,3 +36,8 @@ Communication between business logic and template.
 
 ### Two way data binding
 [()] syntax
+* with two way data binding, we combine property and event bindings.
+
+`<input type="text" class="form-control" [(ngModel)]="serverName">`
+
+### Understanding Directives
