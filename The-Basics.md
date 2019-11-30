@@ -33,3 +33,6 @@ Communication between business logic and template.
 ### Event Binding
 ### Bindable Properties and Events
 ### Passing and Using Data with Event Binding
+
+### Two way data binding
+[()] syntax
