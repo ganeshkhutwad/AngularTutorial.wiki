@@ -50,4 +50,5 @@ Example:
 })
 export class TurnGreenDirective { ... }
 
-### Using ngIf to Output Data Conditionally
+### Using ngIf and else to Output Data Conditionally
+`<p *ngIf="serverCreated; else noServer">Server was created, server name is {{serverName }}</p><ng-template #noServer><p>No Server was created!</p></ng-template>`
