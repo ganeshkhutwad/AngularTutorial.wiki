@@ -41,3 +41,13 @@ Communication between business logic and template.
 `<input type="text" class="form-control" [(ngModel)]="serverName">`
 
 ### Understanding Directives
+* Directives are instructions in the DOM!
+Example:
+<p appTurnGreen>Receives a green background!</p>
+
+@Directive({
+    selector: '[appTurnGreen]'
+})
+export class TurnGreenDirective { ... }
+
+### Using ngIf to Output Data Conditionally
