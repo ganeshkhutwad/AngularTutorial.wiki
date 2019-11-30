@@ -59,4 +59,7 @@ export class TurnGreenDirective { ... }
 ### Styling elements dynamically with ngClass (attribute directive)
 `<p [ngClass]="{online: serverStatus === 'online'}">{{ 'Server' }} with ID {{ serverId }} is {{ getServerStatus() }}</p>`
 
+### ngFor
+`<div *ngFor="let server of servers; let i = index">{{ i + ' ' + server }}</div>`
+
 
